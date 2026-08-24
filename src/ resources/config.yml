@@ -1,0 +1,70 @@
+# ==========================================================
+# MinecraftLink
+# Open-source Discord account linking plugin
+# Minecraft 1.12.2 / Java 8
+# ==========================================================
+
+general:
+  server-name: "Minecraft Server"
+  language: "en"
+
+link:
+  code-length: 6
+  expiration-seconds: 300
+  max-attempts: 5
+
+  # Minimum delay between /link generations.
+  generation-cooldown-seconds: 30
+
+discord:
+  enabled: true
+
+  # Discord bot token.
+  # NEVER commit your real token to Git.
+  token: "CHANGE_ME"
+
+  # Discord guild/server ID.
+  guild-id: "CHANGE_ME"
+
+  roles:
+    verified: "CHANGE_ME"
+
+database:
+  enabled: true
+
+  host: "127.0.0.1"
+  port: 5432
+  database: "minecraftlink"
+  username: "minecraftlink"
+  password: "CHANGE_ME"
+
+  ssl: true
+
+  pool:
+    maximum-size: 10
+    minimum-idle: 2
+    connection-timeout-ms: 5000
+    idle-timeout-ms: 300000
+
+security:
+  cleanup-interval-seconds: 30
+
+messages:
+  prefix: "&8[&bMinecraftLink&8] "
+
+  link-created:
+    - "&aJe linkcode is: &e%code%"
+    - "&7Gebruik in Discord:"
+    - "&f/link %code%"
+    - "&7Deze code verloopt over &e5 minuten&7."
+
+  already-linked: "&cJe Minecraft-account is al gekoppeld."
+  not-linked: "&cJe Minecraft-account is niet gekoppeld."
+  unlink-success: "&aJe Discord-account is succesvol ontkoppeld."
+  link-success: "&aJe Discord-account is succesvol gekoppeld!"
+  code-expired: "&cDeze linkcode is verlopen."
+  code-invalid: "&cDeze linkcode is ongeldig."
+  code-used: "&cDeze linkcode is al gebruikt."
+  rate-limited: "&cJe moet even wachten voordat je een nieuwe linkcode kunt genereren."
+  discord-offline: "&cDe Discord-bot is momenteel niet beschikbaar."
+  database-error: "&cEr is een databasefout opgetreden."

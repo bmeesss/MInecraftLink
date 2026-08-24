@@ -1,0 +1,11 @@
+
+## Wat we nu hebben
+
+De build-layout is nu bewust:
+
+```text id="dqgg6n"
+MinecraftLink.jar
+│
+├── Bukkit/Spigot 1.12.2 API
+├── JDA
+└── PostgreSQL JDBC

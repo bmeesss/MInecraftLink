@@ -1,0 +1,31 @@
+name: MinecraftLink
+version: 1.0.0-SNAPSHOT
+main: nl.minecraftlink.MinecraftLinkPlugin
+author: MinecraftLink Contributors
+description: Open-source Discord account linking for Minecraft 1.12.2
+website: https://github.com/yourname/MinecraftLink
+
+commands:
+  link:
+    description: Link your Minecraft account to Discord
+    usage: /link
+    permission: minecraftlink.link
+
+  unlink:
+    description: Unlink your Minecraft account from Discord
+    usage: /unlink
+    permission: minecraftlink.unlink
+
+permissions:
+
+  minecraftlink.link:
+    description: Allows players to use /link
+    default: true
+
+  minecraftlink.unlink:
+    description: Allows players to use /unlink
+    default: true
+
+  minecraftlink.admin:
+    description: Administrative MinecraftLink permissions
+    default: op
